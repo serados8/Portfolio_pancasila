@@ -460,10 +460,10 @@ body {
     to { opacity: 1; }
 }
 
-/* Small project cards for programming, website, and pancasila */
+/* Compact cards for all project tabs */
 #pancasila .project-card,
 #programming .project-card,
-#website .project-card {
+#kewarganegaraan .project-card {
     max-width: 600px;
     margin: 0 auto;
     padding: 1.5rem;
@@ -471,7 +471,7 @@ body {
 
 #pancasila .project-image,
 #programming .project-image,
-#website .project-image {
+#kewarganegaraan .project-image {
     min-height: 200px;
 }
 
